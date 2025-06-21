@@ -74,7 +74,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Controlify](https://modrinth.com/mod/controlify) | isxander | Client |  | ✅ | ✅ | ✅ | Adds advanced controller support |
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Kir_Antipov | Client |  |  | ✅ | ✅ | Keeps screen active during fullscreen |
 | [Debugify](https://modrinth.com/mod/debugify) | isxander | Both | ✅ | ✅ | ✅ | ✅ | Fixes Mojang bugs, disables telemetry |
-| [FabriZoom](https://modrinth.com/mod/fabrizoom) | - | Client | ✅ |  |  |  | Fork of Ok Zoomer |
+| [FabriZoom](https://modrinth.com/mod/fabrizoom) | trainb0y | Client | ✅ |  |  |  | Fork of Ok Zoomer |
 | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Bruv Network | Client | ✅ | ✅ | ✅ | ✅ | Expands chat history limit to over 65000 |
 | [Main Menu Credits](https://modrinth.com/mod/main-menu-credits) | isxander | Client | ✅ | ✅ | ✅ | ✅ | NO version on title screen |
 | [MidnightControls](https://modrinth.com/mod/midnightcontrols) | Motschen | Client | ✅ |  |  |  | Controller & touchscreen support |
@@ -115,4 +115,4 @@ Mods that are usually not included in the latest modpack (may be on alpha or bet
 | [Item Model Fix](https://modrinth.com/mod/item-model-fix) | PepperCode1 | [Model Gap Fix](https://modrinth.com/mod/model-gap-fix) | Uses a different, potentially more intensive method for fixing models |
 | [MidnightControls](https://modrinth.com/mod/midnightcontrols) | Motschen | [Controlify](https://modrinth.com/mod/controlify) | A controller support mod with slightly different features |
 | [MoreMcmeta](https://modrinth.com/mod/moremcmeta) | soir20 | [Animatica](https://modrinth.com/mod/animatica) | Adds OptiFine's animated textures support |
-| [More Chat History](https://modrinth.com/mod/morechathistory) | JackFred | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Expands chat history limit to to 16384 |
+| [More Chat History](https://modrinth.com/mod/morechathistory) | JackFred | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Expands chat history limit to 16384 |
