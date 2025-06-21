@@ -59,7 +59,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [MoreMcmeta](https://modrinth.com/mod/moremcmeta) | soir20 | Client |  |  |  | ✅ | Adds animated texture support |
 | [Paginated Advancements](https://modrinth.com/mod/paginated-advancements) | DaFuqs | Client |  |  | ✅ | ✅ | Larger, paginated advancement screen |
 | [Polytone](https://modrinth.com/mod/polytone) | MehVahdJukaar  | Client | ✅ | ✅ |✅  | ✅ | OptiFine-style colors and pack features |
-| [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client | ✅ | ✅ | ✅ | ✅ | Resource pack splash & settings tweaks |
+| [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client | ✅ | ✅ | ✅ | ✅ | Adds support for custom splash screen through RPs|
 | [OptiGUI](https://modrinth.com/mod/optigui) | opekope2 | Client |✅  | ✅ | ✅ | ✅ | Custom GUI rendering from resource packs |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | Improved layout for Sodium settings |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | Extra visual options for Sodium |
