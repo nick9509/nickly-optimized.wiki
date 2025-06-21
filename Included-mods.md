@@ -25,7 +25,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [ModernFix](https://modrinth.com/mod/modernfix) | embeddedt | Both | ✅ | ✅ | ✅ | ✅ | Reduces memory usage and improves stability |
 | [MoreCulling](https://modrinth.com/mod/moreculling) | FX | Client | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
 | [Noisium](https://modrinth.com/mod/noisium) | Steveplays | Server |  | ✅ | ✅ | ✅ | Improves world generation performance |
-| [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client | ✅ | ✅ | ✅ | ✅ | Performance improvements for Sodium |
+| [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island|
 | [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client |  | ✅ | ✅ | ✅ | Optimizes particle system |
 | [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  | ✅ | ✅ | Rewrites light engine for better performance |
