@@ -26,11 +26,11 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [MoreCulling](https://modrinth.com/mod/moreculling) | FX | Client | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
 | [Noisium](https://modrinth.com/mod/noisium) | Steveplays | Server |  | ✅ | ✅ | ✅ | Improves world generation performance |
 | [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island|
-| [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client |  | ✅ | ✅ | ✅ | Optimizes particle system |
+| [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client |  | ✅ | ✅ | ✅ | Optimizes and culls particles |
 | [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  | ✅ | ✅ | Rewrites light engine for better performance |
 | [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | JustAlittleWolf | Client | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer ping delay |
-| [ServerCore](https://modrinth.com/mod/servercore) | Wesley1808 | Both | ✅ | ✅ | ✅ | ✅ | Server performance improvements |
+| [ServerCore](https://modrinth.com/mod/servercore) | Wesley1808 | Both | ✅ | ✅ | ✅ | ✅ | Improves server performance |
 | [Smooth Boot](https://modrinth.com/mod/smoothboot-fabric) | UltimateBoomer | Both | ✅ |  |  |  | Reduces freezes during startup |
 | [Sodium](https://modrinth.com/mod/sodium) | CaffeineMC | Client | ✅ | ✅ | ✅ | ✅ | Improves frame rate and rendering efficiency |
 | [Starlight](https://modrinth.com/mod/starlight) | spottedleaf | Both | ✅ | ✅ |  |  | Rewrites light engine for better performance |
