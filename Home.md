@@ -1,4 +1,4 @@
-Welcome to the nickly-optimized wiki!
+Welcome to the Nickly Optimized wiki!
 
 **[Nickly Optimized](https://modrinth.com/modpack/nicklyoptimized) | Other: [only optimization](https://modrinth.com/modpack/omgptimized) / [visual + NO](https://modrinth.com/modpack/nicklyvisualized)**
 
