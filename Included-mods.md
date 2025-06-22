@@ -9,6 +9,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Better Biome Blend](https://modrinth.com/mod/better-biome-blend) | FionaTheMortal | Client | ✅ | ✅ | ✅ | ✅ |  |  |  | Improves biome blending performance |
 | [Better Biome Reblend](https://modrinth.com/mod/bbrb) | Untitled Mod Group | Client |  |  |  |  | ✅ | ✅ | ✅ | Improves biome blending performance |
 | [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric) | ishland | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves chunk generation performance |
+| [Cull Leaves](https://modrinth.com/mod/cull-leaves) | Motschen | Both | ✅ | ✅ |  |  |  |  |  | Stops rendering hidden block faces of leaves |
 | [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | juliand665 | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces CPU usage when Minecraft is unfocused |
 | [Enhanced Block Entities](https://modrinth.com/mod/ebe) | FoundationGames | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up rendering of chests, signs, beds, etc. |
 | [Entity Culling](https://modrinth.com/mod/entityculling) | tr7zw | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Skips rendering of hidden entities |
@@ -46,31 +47,35 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [BetterGrassify](https://modrinth.com/mod/bettergrassify) | UltimatChamp | Client |  |  |  |  | ✅ | ✅ | ✅ | OptiFine-style grass & snow |
 | [Better Mount Hud](https://modrinth.com/mod/better-mount-hud) | Lortseam | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improved mount HUD with food & jump bar |
 | [Better Ping Display [Fabric]](https://modrinth.com/mod/better-ping-display-fabric) | vladmarica | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Adds a configurable numerical ping display to the player list |
-| [Capes](https://modrinth.com/mod/capes) | caelthecolher | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | OptiFine and other capes |
-| [CIT Resewn](https://modrinth.com/mod/cit-resewn) | shsupercm | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ |  | Custom item textures (CIT) |
+| [Capes](https://modrinth.com/mod/capes) | caelthecolher | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | OptiFine and other capes support |
+| [CIT Resewn](https://modrinth.com/mod/cit-resewn) | shsupercm | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ |  | Custom item textures (CIT) support |
 | [Continuity](https://modrinth.com/mod/continuity) | PepperCode1 | Client | ✅* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Connected textures support |
-| [Entity Model Features](https://modrinth.com/mod/entity-model-features) | Traben | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Custom entity models (CEM) |
-| [Entity Texture Features](https://modrinth.com/mod/entity-texture-features) | Traben | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Random/emissive mob textures |
+| Custom Entity Models** | dorianpb | Client | ✅ | ✅ |  |  |  |  |  | Custom entity models (CEM) support |
+| [Entity Model Features](https://modrinth.com/mod/entity-model-features) | Traben | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Custom entity models (CEM) support |
+| [Entity Texture Features](https://modrinth.com/mod/entity-texture-features) | Traben | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Random/emissive mob textures support |
 | [Nuit (formerly FabricSkyboxes)](https://modrinth.com/mod/nuit) | AMereBagatelle | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom skybox support |
 | [FabricSkyboxes Interop](https://modrinth.com/mod/nuit-interop) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | OptiFine skybox pack support |
 | [Fabrishot](https://modrinth.com/mod/fabrishot) | ramidzkh | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | High-res screenshots with F9 |
 | [Iris Shaders](https://modrinth.com/mod/iris) | coderbot | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Shader support (compatible with OptiFine shaders) |
+| [Item Model Fix](https://modrinth.com/mod/item-model-fix) | PepperCode1 | Client | ✅ | ✅ |  |  |  |  |  | Fixes model gaps in blocks/items |
 | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) | LambdAurora | Client | ✅ | ✅ | ✅ | ✅ |  |  |  | Better grass and snow rendering |
 | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | LambdAurora | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Real-time lighting from held/placed sources |
 | [Model Gap Fix](https://modrinth.com/mod/model-gap-fix) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes model gaps in blocks/items |
 | [Paginated Advancements](https://modrinth.com/mod/paginated-advancements) | DaFuqs | Client |  |  |  |  |  | ✅ | ✅ | Larger, paginated advancement screen |
-| [Polytone](https://modrinth.com/mod/polytone) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | OptiFine-style colors and pack features |
-| [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Adds support for custom splash screen through RPs |
-| [OptiGUI](https://modrinth.com/mod/optigui) | opekope2 | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Custom GUI rendering from resource packs |
+| [Polytone](https://modrinth.com/mod/polytone) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | OptiFine-style colors and pack features support |
+| [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Custom splash screen through RPs support |
+| [OptiGUI](https://modrinth.com/mod/optigui) | opekope2 | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Custom GUI rendering from resource packs support |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improved layout for Sodium settings |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Extra visual options for Sodium |
 | [Sodium Shadowy Path Blocks](https://modrinth.com/mod/sodium-shadowy-path-blocks) | Rynnavinx | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes shadowy path rendering |
 
 *1.16.5 [uses Continuity Unofficial Port 1.16](https://modrinth.com/mod/continuity-unofficial-port-1.16).
+**Modrinth link does not exist for these MC versions.
 
 ## Functional
 | Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | Description |
 |------|------|------|------|------|------|------|------|------|------|------|
+| ['Slight' Gui Modifications](https://modrinth.com/mod/slight-gui-modifications) | isxander | Client | ✅ | ✅ |  |  |  |  |  | NO version on title screen |
 | [Blanket](https://modrinth.com/mod/blanket) | KosmX | Client |  |  | ✅ | ✅ | ✅ |  |  | Fixes some bugs |
 | [Borderless Mining](https://modrinth.com/mod/borderless-mining) | comp500 | Client | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | Allows full screen while using other windows |
 | [Clean F3](https://modrinth.com/mod/clean-f3) | tyrannus | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Cleans and simplifies F3 debug screen |
@@ -97,8 +102,8 @@ Mods that make other mods work. Hidden from in-game mod menu, but should not be 
 
 | Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | Description |
 |------|------|------|------|------|------|------|------|------|------|------|
-| [Architectury API](https://modrinth.com/mod/cloth-config) | shedaniel | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes many mods' config work |
-| Cloth API* | shedaniel | Both |  | ✅ |  |  |  |  |  | Makes some mods' config work |
+| [Architectury API](https://modrinth.com/mod/cloth-config) | shedaniel | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes some mods work |
+| Cloth API* | shedaniel | Both |  | ✅ |  |  |  |  |  | Makes some mods work |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | shedaniel | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes many mods' config work |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | modmuss50 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes most mods work |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | modmuss50 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes some mods work |
