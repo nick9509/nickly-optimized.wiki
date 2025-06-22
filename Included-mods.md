@@ -40,7 +40,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 
 ## Cosmetic
 | Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | Description |
-|-------|-------|------|--------|--------|--------|--------|--------|--------|--------|-------------|
+|------|------|------|------|------|------|------|------|------|------|------|
 | [AdvancementInfo](https://modrinth.com/mod/advancementinfo) | Giselbaer | Client | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | UI for advancements: search, requirements, size |
 | [Animatica](https://modrinth.com/mod/animatica) | FoundationGames | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Animated texture support |
 | [BetterGrassify](https://modrinth.com/mod/bettergrassify) | UltimatChamp | Client |  |  |  |  | ✅ | ✅ | ✅ | OptiFine-style grass & snow |
@@ -70,7 +70,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 
 ## Functional
 | Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | Description |
-|------|--------|------|--------|--------|--------|--------|--------|--------|--------|-------------|
+|------|------|------|------|------|------|------|------|------|------|------|
 | [Blanket](https://modrinth.com/mod/blanket) | KosmX | Client |  |  | ✅ | ✅ | ✅ |  |  | Fixes some bugs |
 | [Borderless Mining](https://modrinth.com/mod/borderless-mining) | comp500 | Client | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | Allows full screen while using other windows |
 | [Clean F3](https://modrinth.com/mod/clean-f3) | tyrannus | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Cleans and simplifies F3 debug screen |
@@ -95,7 +95,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 Mods that make other mods work. Hidden from in-game mod menu, but should not be removed.
 
 | Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | Description |
-|------|--------|------|--------|--------|--------|--------|--------|--------|--------|-------------|
+|------|------|------|------|------|------|------|------|------|------|------|
 | [Architectury API](https://modrinth.com/mod/cloth-config) | shedaniel | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes many mods' config work |
 | Cloth API* | shedaniel | Both |  | ✅ |  |  |  |  |  | Makes some mods' config work |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | shedaniel | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes many mods' config work |
