@@ -72,7 +72,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Borderless Mining](https://modrinth.com/mod/borderless-mining) | comp500 | Client | ✅ | ✅ |  |  | Allows full screen while using other windows |
 | [Clean F3](https://modrinth.com/mod/clean-f3) | tyrannus | Client | ✅ | ✅ | ✅ | ✅ | Cleans and simplifies F3 debug screen |
 | [Controlify](https://modrinth.com/mod/controlify) | isxander | Client |  | ✅ | ✅ | ✅ | Adds advanced controller support |
-| [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Kir_Antipov | Client |  |  | ✅ | ✅ | Keeps screen active during fullscreen |
+| [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Kir_Antipov | Client |  |  | ✅ | ✅ | Allows full screen while using other windows |
 | [Debugify](https://modrinth.com/mod/debugify) | isxander | Both | ✅ | ✅ | ✅ | ✅ | Fixes Mojang bugs, disables telemetry |
 | [FabriZoom](https://modrinth.com/mod/fabrizoom) | trainb0y | Client | ✅ |  |  |  | Fork of Ok Zoomer |
 | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Bruv Network | Client | ✅ | ✅ | ✅ | ✅ | Expands chat history limit to over 65000 |
