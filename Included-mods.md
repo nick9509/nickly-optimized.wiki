@@ -4,7 +4,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 
 ## Smooth
 | Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | Description |
-|------|------|------|------|------|------|------|------|------|------|-------|
+|------|------|------|------|------|------|------|------|------|------|------|
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | thosea | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | Optimizes internal vanilla mechanics |
 | [Better Biome Blend](https://modrinth.com/mod/better-biome-blend) | FionaTheMortal | Client | ✅ | ✅ | ✅ | ✅ |  |  |  | Improves biome blending performance |
 | [Better Biome Reblend](https://modrinth.com/mod/bbrb) | Untitled Mod Group | Client |  |  |  |  | ✅ | ✅ | ✅ | Improves biome blending performance |
