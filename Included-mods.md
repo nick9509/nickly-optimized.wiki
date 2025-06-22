@@ -77,18 +77,19 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Controlify](https://modrinth.com/mod/controlify) | isxander | Client |  |  |  |  | ✅ | ✅ | ✅ | Adds advanced controller support |
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Kir_Antipov | Client |  |  |  |  |  | ✅ | ✅ | Allows full screen while using other windows |
 | [Debugify](https://modrinth.com/mod/debugify) | isxander | Both |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes Mojang bugs, disables telemetry |
-| [FabriZoom](https://modrinth.com/mod/fabrizoom) | trainb0y | Client |  |  |  | ✅ |  |  |  | Fork of Ok Zoomer |
 | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Bruv Network | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | Expands chat history limit to over 65000 |
 | [Main Menu Credits](https://modrinth.com/mod/main-menu-credits) | isxander | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | NO version on title screen |
 | [MidnightControls](https://modrinth.com/mod/midnightcontrols) | Motschen | Client |  |  | ✅ | ✅ |  |  |  | Controller & touchscreen support |
 | [MixinTrace](https://modrinth.com/mod/mixintrace) | comp500 | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Helps find cause of crashes |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | Terraformers | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Mod list with descriptions |
+| [More Chat History](https://modrinth.com/mod/morechathistory) | JackFred | Client | ✅ | ✅ | ✅ |  |  |  |  | Expands chat history limit to 16384 |
 | [No Chat Reports](https://modrinth.com/mod/no-chat-reports) | Aizistral | Both |  |  |  | ✅ | ✅ | ✅ | ✅ | Chat indicator and protection |
 | [No Resource Pack Warnings](https://modrinth.com/mod/no-resource-pack-warnings) | Space Walker | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Disables warning screen when applying RPs |
 | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer) | Ennui | Client | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | Scrollable and customizable zoom |
 | [Resourcify](https://modrinth.com/mod/resourcify) | DeDiamondPro | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | RP, DP, Map and shader in-game browser |
 | [StackDeobfuscator](https://modrinth.com/mod/stackdeobf) | booky10 | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Deobfuscates stack traces for debugging |
 | [YOSBR](https://modrinth.com/mod/yosbr) | shedaniel | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Keeps settings after modpack updates |
+| [Zoomify](https://modrinth.com/mod/zoomify) | isxander | Client |  |  | ✅ | ✅ |  |  |  | Scrollable and customizable zoom |
 
 ## Libraries
 
