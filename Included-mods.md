@@ -44,6 +44,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Animatica](https://modrinth.com/mod/animatica) | FoundationGames | Client | ✅ | ✅ | ✅ |  | Animated texture support |
 | [BetterGrassify](https://modrinth.com/mod/bettergrassify) | UltimatChamp | Client |  | ✅ | ✅ | ✅ | OptiFine-style grass & snow |
 | [Better Mount Hud](https://modrinth.com/mod/better-mount-hud) | Lortseam | Client | ✅ | ✅ | ✅ | ✅ | Improved mount HUD with food & jump bar |
+| [Better Ping Display [Fabric]](https://modrinth.com/mod/better-ping-display-fabric) | vladmarica | Client | ✅ | ✅ | ✅ | ✅ | Adds a configurable numerical ping display to the player list |
 | [Capes](https://modrinth.com/mod/capes) | caelthecolher | Client | ✅ | ✅ | ✅ | ✅ | OptiFine and other capes |
 | [CIT Resewn](https://modrinth.com/mod/cit-resewn) | shsupercm | Client | ✅ | ✅ | ✅ |  | Custom item textures (CIT) |
 | [Continuity](https://modrinth.com/mod/continuity) | PepperCode1 | Client | ✅ | ✅ | ✅ | ✅ | Connected textures support |
