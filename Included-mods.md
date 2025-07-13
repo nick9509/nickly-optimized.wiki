@@ -3,40 +3,39 @@ Here you can find the mod comparison table between the currently supported Minec
 The selected mods are inspired, but not limited by the [list of OptiFine alternatives](https://lambdaurora.dev/optifine_alternatives). 
 
 ## Smooth
-| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | Description |
-|------|------|------|------|------|------|------|------|------|------|------|
-| [BadOptimizations](https://modrinth.com/mod/badoptimizations) | thosea | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | Optimizes internal vanilla mechanics |
-| [Better Biome Blend](https://modrinth.com/mod/better-biome-blend) | FionaTheMortal | Client | ✅ | ✅ | ✅ | ✅ |  |  |  | Improves biome blending performance |
-| [Better Biome Reblend](https://modrinth.com/mod/bbrb) | Untitled Mod Group | Client |  |  |  |  | ✅ | ✅ | ✅ | Improves biome blending performance |
-| [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric) | ishland | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves chunk generation performance |
-| [Cull Leaves](https://modrinth.com/mod/cull-leaves) | Motschen | Both | ✅ | ✅ |  |  |  |  |  | Stops rendering hidden block faces of leaves |
-| [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | juliand665 | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces CPU usage when Minecraft is unfocused |
-| [Enhanced Block Entities](https://modrinth.com/mod/ebe) | FoundationGames | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up rendering of chests, signs, beds, etc. |
-| [Entity Culling](https://modrinth.com/mod/entityculling) | tr7zw | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Skips rendering of hidden entities |
-| [Fast IP Ping](https://modrinth.com/mod/fast-ip-ping) | fallen-breath | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up server list pinging |
-| [FastQuit](https://modrinth.com/mod/fastquit) | contaria | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Instantly exits singleplayer worlds |
-| [FerriteCore](https://modrinth.com/mod/ferrite-core) | malte0811 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces RAM usage |
-| [GpuTape](https://modrinth.com/mod/gputape) | Mr.Toad | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes VRAM leaks |
-| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RaphiMC | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes rendering and GUI performance |
-| [Krypton](https://modrinth.com/mod/krypton) | astei | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes networking stack |
-| [Language Reload](https://modrinth.com/mod/language-reload) | Jerozgen | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Enables instant language switching and search |
-| [LazyDFU](https://modrinth.com/mod/lazydfu) | astei | Both | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | Speeds up initial game startup |
-| [Lithium](https://modrinth.com/mod/lithium) | CaffeineMC | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server-side performance and physics |
-| [MemoryLeakFix](https://modrinth.com/mod/memoryleakfix) | FX | Both |  |  |  | ✅ | ✅ |  |  | Fixes memory leaks in the game |
-| [ModernFix](https://modrinth.com/mod/modernfix) | embeddedt | Both | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces memory usage, fixes some performance issues |
-| [MoreCulling](https://modrinth.com/mod/moreculling) | FX | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
-| [Noisium](https://modrinth.com/mod/noisium) | Steveplays | Server |  |  |  |  | ✅ | ✅ | ✅ | Improves world generation performance |
-| [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island |
-| [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client |  |  |  |  | ✅ | ✅ | ✅ | Optimizes and culls particles |
-| [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
-| [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  |  |  |  | ✅ | ✅ | Rewrites light engine for better performance |
-| [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | JustAlittleWolf | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer ping delay |
-| [ServerCore](https://modrinth.com/mod/servercore) | Wesley1808 | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server performance |
-| [Smooth Boot](https://modrinth.com/mod/smoothboot-fabric) | UltimateBoomer | Both | ✅ | ✅ | ✅ | ✅ |  |  |  | Reduces freezes during startup |
-| [Sodium](https://modrinth.com/mod/sodium) | CaffeineMC | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves frame rate and rendering efficiency |
-| [Starlight](https://modrinth.com/mod/starlight) | spottedleaf | Both |  | ✅ | ✅ | ✅ | ✅ |  |  | Rewrites light engine for better performance |
-| [ThreadTweak](https://modrinth.com/mod/threadtweak) | getchoo | Both |  |  |  |  | ✅ | ✅ | ✅ | Improves multithreading |
-| [Very Many Players (Fabric)](https://modrinth.com/mod/vmp-fabric) | ishland | Both |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes servers for high player count |
+| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | Description |
+|------|------|------|------|------|------|------|------|------|------|------|------|
+| [BadOptimizations](https://modrinth.com/mod/badoptimizations) | thosea | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes internal vanilla mechanics |
+| [Better Biome Blend](https://modrinth.com/mod/better-biome-blend) | FionaTheMortal | Client | ✅ | ✅ | ✅ | ✅ |  |  |  |  | Improves biome blending performance |
+| [Better Biome Reblend](https://modrinth.com/mod/bbrb) | Untitled Mod Group | Client |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Improves biome blending performance |
+| [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric) | ishland | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves chunk generation performance |
+| [Cull Leaves](https://modrinth.com/mod/cull-leaves) | Motschen | Both | ✅ | ✅ |  |  |  |  |  |  | Stops rendering hidden block faces of leaves |
+| [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | juliand665 | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces CPU usage when Minecraft is unfocused |
+| [Enhanced Block Entities](https://modrinth.com/mod/ebe) | FoundationGames | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | Speeds up rendering of chests, signs, beds, etc. |
+| [Entity Culling](https://modrinth.com/mod/entityculling) | tr7zw | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Skips rendering of hidden entities |
+| [Fast IP Ping](https://modrinth.com/mod/fast-ip-ping) | fallen-breath | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up server list pinging |
+| [FastQuit](https://modrinth.com/mod/fastquit) | contaria | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Instantly exits singleplayer worlds |
+| [FerriteCore](https://modrinth.com/mod/ferrite-core) | malte0811 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces RAM usage |
+| [GpuTape](https://modrinth.com/mod/gputape) | Mr.Toad | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes VRAM leaks |
+| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RaphiMC | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes rendering and GUI performance |
+| [Krypton](https://modrinth.com/mod/krypton) | astei | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes networking stack |
+| [Language Reload](https://modrinth.com/mod/language-reload) | Jerozgen | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Enables instant language switching and search |
+| [LazyDFU](https://modrinth.com/mod/lazydfu) | astei | Both | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | Speeds up initial game startup |
+| [Lithium](https://modrinth.com/mod/lithium) | CaffeineMC | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server-side performance and physics |
+| [MemoryLeakFix](https://modrinth.com/mod/memoryleakfix) | FX | Both |  |  |  | ✅ | ✅ |  |  |  | Fixes memory leaks in the game |
+| [ModernFix](https://modrinth.com/mod/modernfix) | embeddedt | Both | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  | Reduces memory usage, fixes some performance issues |
+| [MoreCulling](https://modrinth.com/mod/moreculling) | FX | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
+| [Noisium](https://modrinth.com/mod/noisium) | Steveplays | Server |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Improves world generation performance |
+| [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island |
+| [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes and culls particles |
+| [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
+| [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Rewrites light engine for better performance |
+| [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | JustAlittleWolf | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer ping delay |
+| [ServerCore](https://modrinth.com/mod/servercore) | Wesley1808 | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server performance |
+| [Smooth Boot](https://modrinth.com/mod/smoothboot-fabric) | UltimateBoomer | Both | ✅ | ✅ | ✅ | ✅ |  |  |  |  | Reduces freezes during startup |
+| [Sodium](https://modrinth.com/mod/sodium) | CaffeineMC | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves frame rate and rendering efficiency |
+| [Starlight](https://modrinth.com/mod/starlight) | spottedleaf | Both |  | ✅ | ✅ | ✅ | ✅ |  |  |  | Rewrites light engine for better performance |
+| [Very Many Players (Fabric)](https://modrinth.com/mod/vmp-fabric) | ishland | Both |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes servers for high player count |
 
 
 ## Cosmetic
