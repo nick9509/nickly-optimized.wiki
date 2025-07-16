@@ -47,14 +47,14 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [BetterGrassify](https://modrinth.com/mod/bettergrassify) | UltimatChamp | Client |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | OptiFine-style grass & snow |
 | [Better Mount HUD](https://modrinth.com/mod/better-mount-hud) | Lortseam | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improved mount HUD with food & jump bar |
 | [Better Ping Display [Fabric]](https://modrinth.com/mod/better-ping-display-fabric) | vladmarica | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | Adds a configurable numerical ping display to the player list |
-| [Cape Provider](https://modrinth.com/mod/cape-provider) | litetex | Client |  |  |  |  |  |  |  |  | ✅ | OptiFine and other capes support |
-| [Capes](https://modrinth.com/mod/capes) | caelthecolher | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | OptiFine and other capes support |
+| [Cape Provider](https://modrinth.com/mod/cape-provider) | litetex | Client |  |  |  |  |  |  | ✅ | ✅ | ✅ | OptiFine and other capes support |
+| [Capes](https://modrinth.com/mod/capes) | caelthecolher | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | OptiFine and other capes support |
 | [CIT Resewn](https://modrinth.com/mod/cit-resewn) | shsupercm | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | Custom item textures (CIT) support |
 | [Continuity](https://modrinth.com/mod/continuity) | PepperCode1 | Client | ✅* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Connected textures support |
 | Custom Entity Models** | dorianpb | Client | ✅ | ✅ |  |  |  |  |  |  |  | Custom entity models (CEM) support |
 | [Entity Model Features](https://modrinth.com/mod/entity-model-features) | Traben | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom entity models (CEM) support |
 | [Entity Texture Features](https://modrinth.com/mod/entity-texture-features) | Traben | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Random/emissive mob textures support |
-| [Nuit](https://modrinth.com/mod/nuit) | AMereBagatelle | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | Custom skybox support |
+| [Nuit](https://modrinth.com/mod/nuit) | AMereBagatelle | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | Custom skybox pack support |
 | [Nuit Interop](https://modrinth.com/mod/nuit-interop) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | OptiFine skybox pack support |
 | [Fabrishot](https://modrinth.com/mod/fabrishot) | ramidzkh | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | High-res screenshots with F9 |
 | [Iris Shaders](https://modrinth.com/mod/iris) | coderbot | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Shader support (compatible with OptiFine shaders) |
@@ -66,6 +66,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Paginated Advancements](https://modrinth.com/mod/paginated-advancements) | DaFuqs | Client |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Larger, paginated advancement screen |
 | [Polytone](https://modrinth.com/mod/polytone) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | OptiFine-style colors and pack features support |
 | [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom splash screen through RPs support |
+| [Optiboxes](https://modrinth.com/mod/optiboxes) | Legacy Visuals Project | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | OptiFine/custom skybox pack support |
 | [OptiGUI](https://modrinth.com/mod/optigui) | opekope2 | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom GUI rendering from resource packs support |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improved layout for Sodium settings |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Extra visual options for Sodium |
