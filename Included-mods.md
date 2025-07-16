@@ -138,3 +138,4 @@ Mods that are usually not included in the latest modpack (may be on alpha or bet
 | [MoreMcmeta](https://modrinth.com/mod/moremcmeta) | soir20 | [Animatica](https://modrinth.com/mod/animatica) | Adds OptiFine's animated textures support |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | JackFred | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Expands chat history limit to 16384 |
 | [Numeral Ping](https://modrinth.com/mod/numeral-ping) | TheKodeToad | [Better Ping Display [Fabric]](https://modrinth.com/mod/better-ping-display-fabric) | Adds a configurable numerical ping display to the player list |
+| [Optiboxes](https://modrinth.com/mod/optiboxes) | Legacy Visuals Project | [Nuit](https://modrinth.com/mod/nuit)/[Nuit Interop](https://modrinth.com/mod/nuit-interop) | OptiFine/custom skybox pack support |
