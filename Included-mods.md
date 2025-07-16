@@ -66,7 +66,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Paginated Advancements](https://modrinth.com/mod/paginated-advancements) | DaFuqs | Client |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Larger, paginated advancement screen |
 | [Polytone](https://modrinth.com/mod/polytone) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | OptiFine-style colors and pack features support |
 | [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom splash screen through RPs support |
-| [Optiboxes](https://modrinth.com/mod/optiboxes) | Legacy Visuals Project | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | OptiFine/custom skybox pack support |
+| [Optiboxes](https://modrinth.com/mod/optiboxes) | Legacy Visuals Project | Client |  |  |  |  |  |  |  | ✅ | ✅ | OptiFine/custom skybox pack support |
 | [OptiGUI](https://modrinth.com/mod/optigui) | opekope2 | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom GUI rendering from resource packs support |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improved layout for Sodium settings |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Extra visual options for Sodium |
