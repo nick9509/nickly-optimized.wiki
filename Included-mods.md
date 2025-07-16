@@ -117,7 +117,7 @@ Mods that make other mods work. Hidden from in-game mod menu, but should not be 
 | [Fzzy Config](https://modrinth.com/mod/fzzy-config) | fzzyhmstrs | Both |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Makes Particle Core’s config work |
 | [Indium](https://modrinth.com/mod/indium) | comp500 | Client | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | Adds support for the Rendering API (more parity mods) |
 | [MidnightLib](https://modrinth.com/mod/midnightlib) | Motschen | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes some mods work |
-| [Text Placeholder API](https://modrinth.com/mod/placeholder-api) | Patbox | both |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Required by Mod Menu |
+| [Text Placeholder API](https://modrinth.com/mod/placeholder-api) | Patbox | both |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Required by Mod Menu |
 | [YetAnotherConfigLib](https://modrinth.com/mod/yacl) | isxander | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes some mods' config work |
 
 
