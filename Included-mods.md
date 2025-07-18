@@ -3,7 +3,7 @@ Here you can find the mod comparison table between the currently supported Minec
 The selected mods are inspired, but not limited by the [list of OptiFine alternatives](https://lambdaurora.dev/optifine_alternatives). 
 
 ## Smooth
-| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.7 | Description |
+| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.8 | Description |
 |------|------|------|------|------|------|------|------|------|------|------|------|------|
 | [AsyncParticles](https://modrinth.com/mod/asyncparticles) | Harvey_Husky | Client |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes and culls particles |
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | thosea | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes internal vanilla mechanics |
