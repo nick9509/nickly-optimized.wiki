@@ -18,6 +18,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [FastQuit](https://modrinth.com/mod/fastquit) | contaria | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Instantly exits singleplayer worlds |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | malte0811 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces RAM usage |
 | [GpuTape](https://modrinth.com/mod/gputape) | Mr.Toad | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes VRAM leaks |
+| [Hydrogen](https://modrinth.com/mod/hydrogen) | CaffeineMC | Both | ✅ | ✅ |  |  |  |  |  |  |  | Reduces RAM usage |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RaphiMC | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes rendering and GUI performance |
 | [Krypton](https://modrinth.com/mod/krypton) | astei | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes networking stack |
 | [Language Reload](https://modrinth.com/mod/language-reload) | Jerozgen | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Enables instant language switching and search |
@@ -30,7 +31,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island |
 | [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes and culls particles |
 | [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
-| [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Rewrites light engine for better performance |
+| [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Rewrites light engine for better performance |
 | [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | JustAlittleWolf | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer ping delay |
 | [ServerCore](https://modrinth.com/mod/servercore) | Wesley1808 | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server performance |
 | [Sodium](https://modrinth.com/mod/sodium) | CaffeineMC | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves frame rate and rendering efficiency |
