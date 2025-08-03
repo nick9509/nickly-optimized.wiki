@@ -30,6 +30,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Noisium](https://modrinth.com/mod/noisium) | Steveplays | Server |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Improves world generation performance |
 | [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island |
 | [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes and culls particles |
+| [Phosphor](https://modrinth.com/mod/phosphor) | CaffeineMC | Both | ✅ |  |  |  |  |  |  |  |  | Rewrites light engine for better performance |
 | [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Rewrites light engine for better performance |
 | [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | JustAlittleWolf | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer ping delay |
