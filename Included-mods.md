@@ -17,7 +17,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Fast IP Ping](https://modrinth.com/mod/fast-ip-ping) | fallen-breath | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Speeds up server list pinging |
 | [FastQuit](https://modrinth.com/mod/fastquit) | contaria | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Instantly exits singleplayer worlds |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | malte0811 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces RAM usage |
-| [GpuTape](https://modrinth.com/mod/gputape) | Mr.Toad | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes VRAM leaks |
+| [GPUBooster](https://modrinth.com/mod/gputape) | Mr.Toad | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes VRAM leaks |
 | [Hydrogen](https://modrinth.com/mod/hydrogen) | CaffeineMC | Both | ✅ | ✅ |  |  |  |  |  |  |  | Reduces RAM usage |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RaphiMC | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes rendering and GUI performance |
 | [Krypton](https://modrinth.com/mod/krypton) | astei | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes networking stack |
