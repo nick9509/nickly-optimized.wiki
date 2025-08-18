@@ -53,6 +53,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [CIT Resewn](https://modrinth.com/mod/cit-resewn) | shsupercm | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | Custom item textures (CIT) support |
 | [Continuity](https://modrinth.com/mod/continuity) | PepperCode1 | Client | ✅* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Connected textures support |
 | Custom Entity Models** | dorianpb | Client | ✅ | ✅ |  |  |  |  |  |  |  | Custom entity models (CEM) support |
+| [Custom GUI](https://modrinth.com/mod/customgui) | omoflop | Client | ✅ | ✅ |  |  |  |  |  |  |  | Custom GUI rendering from resource packs support |
 | [Entity Model Features](https://modrinth.com/mod/entity-model-features) | Traben | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom entity models (CEM) support |
 | [Entity Texture Features](https://modrinth.com/mod/entity-texture-features) | Traben | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Random/emissive mob textures support |
 | [Nuit](https://modrinth.com/mod/nuit) | AMereBagatelle | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | Custom skybox pack support |
