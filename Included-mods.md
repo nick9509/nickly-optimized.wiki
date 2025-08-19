@@ -86,12 +86,11 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Blanket](https://modrinth.com/mod/blanket) | KosmX | Client |  |  | ✅ | ✅ | ✅ |  |  |  |  | Fixes some bugs |
 | [Borderless Mining](https://modrinth.com/mod/borderless-mining) | comp500 | Client | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | Allows full screen while using other windows |
 | [Clean F3](https://modrinth.com/mod/clean-f3) | tyrannus | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Cleans and simplifies F3 debug screen |
-| [Controlify](https://modrinth.com/mod/controlify) | isxander | Client |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Adds advanced controller support |
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Kir_Antipov | Client |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Allows full screen while using other windows |
 | [Debugify](https://modrinth.com/mod/debugify) | isxander | Both |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes Mojang bugs, disables telemetry |
 | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Bruv Network | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Expands chat history limit to over 65000 |
 | [Main Menu Credits](https://modrinth.com/mod/main-menu-credits) | isxander | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | NO version on title screen |
-| [MidnightControls](https://modrinth.com/mod/midnightcontrols) | Motschen | Client |  |  | ✅ | ✅ |  |  |  |  |  | Controller & touchscreen support |
+| [MidnightControls](https://modrinth.com/mod/midnightcontrols) | Motschen | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Controller & touchscreen support |
 | [MixinTrace](https://modrinth.com/mod/mixintrace) | comp500 | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Helps find cause of crashes |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | Terraformers | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Mod list with descriptions |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | JackFred | Client | ✅ | ✅ | ✅ |  |  |  |  |  |  | Expands chat history limit to 16384 |
@@ -136,7 +135,6 @@ Mods that are usually not included in the latest modpack (may be on alpha or bet
 | [Custom Entity Models](https://modrinth.com/mod/cem) | dorianpb | [Entity Model Features](https://modrinth.com/mod/entity-model-features) | A slightly less compatible custom entity models mod |
 | [Cull Less Leaves](https://modrinth.com/mod/cull-less-leaves) | isxander | [MoreCulling](https://modrinth.com/mod/moreculling) | Makes only the leaves cull faster |
 | [Item Model Fix](https://modrinth.com/mod/item-model-fix) | PepperCode1 | [Model Gap Fix](https://modrinth.com/mod/model-gap-fix) | Uses a different, potentially more intensive method for fixing models |
-| [MidnightControls](https://modrinth.com/mod/midnightcontrols) | Motschen | [Controlify](https://modrinth.com/mod/controlify) | A controller support mod with slightly different features |
 | [MoreMcmeta](https://modrinth.com/mod/moremcmeta) | soir20 | [Animatica](https://modrinth.com/mod/animatica) | Adds OptiFine's animated textures support |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | JackFred | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Expands chat history limit to 16384 |
 | [Numeral Ping](https://modrinth.com/mod/numeral-ping) | TheKodeToad | [Better Ping Display [Fabric]](https://modrinth.com/mod/better-ping-display-fabric) | Adds a configurable numerical ping display to the player list |
