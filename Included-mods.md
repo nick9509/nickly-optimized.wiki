@@ -61,7 +61,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Fabrishot](https://modrinth.com/mod/fabrishot) | ramidzkh | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | High-res screenshots with F9 |
 | [Iris Shaders](https://modrinth.com/mod/iris) | coderbot | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Shader support (compatible with OptiFine shaders) |
 | [Item Model Fix](https://modrinth.com/mod/item-model-fix) | PepperCode1 | Client | ✅ | ✅ |  |  |  |  |  |  |  | Fixes model gaps in blocks/items |
-| [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) | LambdAurora | Client | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  | Better grass and snow rendering |
+| [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) | LambdAurora | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Better grass and snow rendering |
 | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | LambdAurora | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Real-time lighting from held/placed sources |
 | [Model Gap Fix](https://modrinth.com/mod/model-gap-fix) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes model gaps in blocks/items |
 | [Numeral Ping](https://modrinth.com/mod/numeral-ping) | TheKodeToad | Client |  |  |  |  |  |  |  |  | ✅ | Adds a configurable numerical ping display to the player list |
@@ -130,7 +130,7 @@ Mods that are usually not included in the latest modpack (may be on alpha or bet
 
 | Name | Author | Alternative for | Description |
 |------|------|------|------|
-| [Better Beds](https://modrinth.com/mod/better-beds) | Motschen | [Enhanced Block Entities](https://modrinth.com/mod/enhanced-block-entities) | Makes only the beds render faster |
+| [BetterGrassify](https://modrinth.com/mod/bettergrassify) | UltimatChamp | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) | OptiFine-style grass & snow |
 | [Cape Provider](https://modrinth.com/mod/cape-provider) | litetex | [Capes](https://modrinth.com/mod/capes) | OptiFine and other capes support |
 | [Custom Entity Models](https://modrinth.com/mod/cem) | dorianpb | [Entity Model Features](https://modrinth.com/mod/entity-model-features) | A slightly less compatible custom entity models mod |
 | [Cull Less Leaves](https://modrinth.com/mod/cull-less-leaves) | isxander | [MoreCulling](https://modrinth.com/mod/moreculling) | Makes only the leaves cull faster |
