@@ -41,7 +41,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 
 
 ## Cosmetic
-| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.7 | Description |
+| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.8 | Description |
 |------|------|------|------|------|------|------|------|------|------|------|------|------|
 | [AdvancementInfo](https://modrinth.com/mod/advancementinfo) | Giselbaer | Client | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | UI for advancements: search, requirements, size |
 | [Animatica](https://modrinth.com/mod/animatica) | FoundationGames | Client |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Animated texture support |
@@ -64,8 +64,8 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) | LambdAurora | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Better grass and snow rendering |
 | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | LambdAurora | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Real-time lighting from held/placed sources |
 | [Model Gap Fix](https://modrinth.com/mod/model-gap-fix) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes model gaps in blocks/items |
-| [Numeral Ping](https://modrinth.com/mod/numeral-ping) | TheKodeToad | Client |  |  |  |  |  |  |  |  | ✅ | Adds a configurable numerical ping display to the player list |
 | [Paginated Advancements](https://modrinth.com/mod/paginated-advancements) | DaFuqs | Client |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Larger, paginated advancement screen |
+| [Ping View](https://modrinth.com/mod/ping-view) | karlsson1000 | Client |  |  |  |  |  |  |  |  | ✅ | Adds a configurable numerical ping display to the player list |
 | [Polytone](https://modrinth.com/mod/polytone) | MehVahdJukaar | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | OptiFine-style colors and pack features support |
 | [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom splash screen through RPs support |
 | [Optiboxes](https://modrinth.com/mod/optiboxes) | Legacy Visuals Project | Client |  |  |  |  |  |  |  | ✅ | ✅ | OptiFine/custom skybox pack support |
@@ -80,7 +80,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 
 
 ## Functional
-| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.7 | Description |
+| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.8 | Description |
 |------|--------|------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 | ['Slight' Gui Modifications](https://modrinth.com/mod/slight-gui-modifications) | isxander | Client | ✅ | ✅ |  |  |  |  |  |  |  | NO version on title screen |
 | [Blanket](https://modrinth.com/mod/blanket) | KosmX | Client |  |  | ✅ | ✅ | ✅ |  |  |  |  | Fixes some bugs |
@@ -107,7 +107,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 
 Mods that make other mods work. Hidden from in-game mod menu, but should not be removed.
 
-| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.7 | Description |
+| Name | Author | Type | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 | 1.21.5 | 1.21.8 | Description |
 |------|--------|------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 | [Architectury API](https://modrinth.com/mod/architectury-api) | shedaniel | Both | ✅ | ✅ |  |  |  |  |  |  |  | Makes some mods work |
 | Cloth API* | shedaniel | Both |  | ✅ |  |  |  |  |  |  |  | Makes some mods work |
