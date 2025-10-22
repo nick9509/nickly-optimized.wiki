@@ -25,7 +25,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [LazyDFU](https://modrinth.com/mod/lazydfu) | astei | Both | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | Speeds up initial game startup |
 | [Lithium](https://modrinth.com/mod/lithium) | CaffeineMC | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server-side performance and physics |
 | [MemoryLeakFix](https://modrinth.com/mod/memoryleakfix) | FX | Both |  |  |  | ✅ | ✅ |  |  |  |  | Fixes memory leaks in the game |
-| [ModernFix](https://modrinth.com/mod/modernfix) | embeddedt | Both | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | Reduces memory usage, fixes some performance issues |
+| [ModernFix](https://modrinth.com/mod/modernfix) | embeddedt | Both | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅* | ✅* | Reduces memory usage, fixes some performance issues |
 | [MoreCulling](https://modrinth.com/mod/moreculling) | FX | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
 | [Noisium](https://modrinth.com/mod/noisium) | Steveplays | Server |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | Improves world generation performance |
 | [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island |
@@ -38,6 +38,8 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Sodium](https://modrinth.com/mod/sodium) | CaffeineMC | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves frame rate and rendering efficiency |
 | [Starlight](https://modrinth.com/mod/starlight) | spottedleaf | Both |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | Rewrites light engine for better performance |
 | [Very Many Players (Fabric)](https://modrinth.com/mod/vmp-fabric) | ishland | Both |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes servers for high player count |
+
+*Uses [ModernFix-mVUS](https://modrinth.com/mod/modernfix-mvus) by Coredex.
 
 
 ## Cosmetic
