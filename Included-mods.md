@@ -34,7 +34,6 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | ishland | Both |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | Rewrites light engine for better performance |
 | [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | JustAlittleWolf | Client |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer ping delay |
-| [ServerCore](https://modrinth.com/mod/servercore) | Wesley1808 | Both |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server performance |
 | [Sodium](https://modrinth.com/mod/sodium) | CaffeineMC | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves frame rate and rendering efficiency |
 | [Starlight](https://modrinth.com/mod/starlight) | spottedleaf | Both |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | Rewrites light engine for better performance |
 | [Very Many Players (Fabric)](https://modrinth.com/mod/vmp-fabric) | ishland | Both |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes servers for high player count |
