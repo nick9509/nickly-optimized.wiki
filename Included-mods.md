@@ -90,7 +90,7 @@ Mods that make other mods work. Hidden from in-game mod menu, but should not be 
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | shedaniel | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes many mods' config work |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | modmuss50 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes most mods work |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | modmuss50 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes some mods work |
-| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port-fabric) | Fuzs | Both |   |   |   | ✅ | ✅ | ✅ | ✅ | ✅ | Makes RRLS' config work |
+| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port-fabric) | Fuzs | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes RRLS' config work |
 | [Fzzy Config](https://modrinth.com/mod/fzzy-config) | fzzyhmstrs | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | Makes Particle Core’s config work |
 | [Indium](https://modrinth.com/mod/indium) | comp500 | Client | ✅ | ✅ | ✅ |   |   |   |   |   | Adds support for the Rendering API (more parity mods) |
 | [MidnightLib](https://modrinth.com/mod/midnightlib) | Motschen | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Makes Puzzle work |
