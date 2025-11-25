@@ -15,6 +15,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [FastQuit](https://modrinth.com/mod/fastquit) | contaria | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Instantly exits singleplayer worlds |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | malte0811 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Reduces RAM usage |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RaphiMC | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Optimizes rendering and GUI performance |
+| [Ixeris](https://modrinth.com/mod/ixeris) | decce6 | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Off-thread event polling for improved performance |
 | [Language Reload](https://modrinth.com/mod/language-reload) | Jerozgen | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Enables instant language switching and search |
 | [LazyDFU](https://modrinth.com/mod/lazydfu) | astei | Both | ✅ | ✅ | ✅ |  |  |  |  |  | Speeds up initial game startup |
 | [Lithium](https://modrinth.com/mod/lithium) | CaffeineMC | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server-side performance and physics |
