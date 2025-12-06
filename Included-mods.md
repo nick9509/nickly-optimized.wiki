@@ -21,7 +21,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Lithium](https://modrinth.com/mod/lithium) | CaffeineMC | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server-side performance and physics |
 | [ModernFix](https://modrinth.com/mod/modernfix) | embeddedt | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅* | ✅* | ✅* | Reduces memory usage, fixes some performance issues |
 | [MoreCulling](https://modrinth.com/mod/moreculling) | FX | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
-| [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | Improves performance on big multiplayer servers such as MCC Island |
+| [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island |
 | [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | Optimizes and culls particles |
 | [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
 | [Server Pinger Fixer](https://modrinth.com/mod/serverpingerfixer) | JustAlittleWolf | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes multiplayer ping delay |
@@ -66,9 +66,11 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 |------|--------|------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|--------|
 | [Blanket](https://modrinth.com/mod/blanket) | KosmX | Client | ✅ |   |   |   |   |   |   |   | Fixes some bugs |
 | [Borderless Mining](https://modrinth.com/mod/borderless-mining) | comp500 | Client | ✅ | ✅ |   |   |   |   |   |   | Allows full screen while using other windows |
+| [BugFixerUpper](https://modrinth.com/mod/bugfixerupper) | 2No2Name | Client | ✅ |   |   |   |   |   |   |   | Fixes some bugs |
 | [Clean F3](https://modrinth.com/mod/clean-f3) | tyrannus | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | Cleans and simplifies F3 debug screen |
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Kir_Antipov | Client |   |   | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Allows full screen while using other windows |
 | [Debugify](https://modrinth.com/mod/debugify) | isxander | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes Mojang bugs, disables telemetry |
+| [FixMCStats](https://modrinth.com/mod/fixmcstats) | elmital | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes Mojang bugs related to stats |
 | [Longer Chat History](https://modrinth.com/mod/longer-chat-history) | Bruv Network | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Expands chat history limit to over 65000 |
 | [Main Menu Credits](https://modrinth.com/mod/main-menu-credits) | isxander | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | NO version on title screen |
 | [MixinTrace](https://modrinth.com/mod/mixintrace) | comp500 | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Helps find cause of crashes |
