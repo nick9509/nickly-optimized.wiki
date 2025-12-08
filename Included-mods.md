@@ -20,7 +20,7 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [LazyDFU](https://modrinth.com/mod/lazydfu) | astei | Both | ✅ | ✅ | ✅ |  |  |  |  |  | Speeds up initial game startup |
 | [Lithium](https://modrinth.com/mod/lithium) | CaffeineMC | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves server-side performance and physics |
 | [ModernFix](https://modrinth.com/mod/modernfix) | embeddedt | Both | ✅ | ✅ | ✅ | ✅ | ✅ | ✅* | ✅* | ✅* | Reduces memory usage, fixes some performance issues |
-| [MoreCulling](https://modrinth.com/mod/moreculling) | FX | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
+| [More Culling](https://modrinth.com/mod/moreculling) | FX | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Stops rendering hidden block faces |
 | [Noxesium](https://modrinth.com/mod/noxesium) | Aeltumn | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improves performance on big multiplayer servers such as MCC Island |
 | [Particle Core](https://modrinth.com/mod/particle-core) | fzzyhmstrs | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | Optimizes and culls particles |
 | [Remove Reloading Screen](https://modrinth.com/mod/rrls) | dimadencep | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Loads resource packs in background |
@@ -55,9 +55,9 @@ The selected mods are inspired, but not limited by the [list of OptiFine alterna
 | [Ping View](https://modrinth.com/mod/ping-view) | karlsson1000 | Client |   |   |   |   |   |   | ✅ | ✅ | Adds a configurable numerical ping display to the player list |
 | [Polytone](https://modrinth.com/mod/polytone) | MehVahdJukaar | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   |   | OptiFine-style colors and pack features support |
 | [Puzzle](https://modrinth.com/mod/puzzle) | Motschen | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom splash screen through RPs support |
-| [Optiboxes](https://modrinth.com/mod/optiboxes) | Legacy Visuals Project | Client |   |   |   |   |   | ✅ | ✅ | ✅ | OptiFine/custom skybox pack support |
 | [OptiGUI](https://modrinth.com/mod/optigui) | opekope2 | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Custom GUI rendering from resource packs support |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Improved layout for Sodium settings |
+| [Skyboxify](https://modrinth.com/mod/skyboxify) | Legacy Visuals Project | Client |   |   |   |   |   | ✅ | ✅ | ✅ | OptiFine/custom skybox pack support |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | FlashyReese | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Extra visual options for Sodium |
 | [Sodium Shadowy Path Blocks](https://modrinth.com/mod/sodium-shadowy-path-blocks) | Rynnavinx | Client | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Fixes shadowy path rendering |
 
